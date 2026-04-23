@@ -1,0 +1,3 @@
+[application]
+config/name="Abu Janna"
+run/main_scene="res://Main.tscn"
